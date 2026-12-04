@@ -1,0 +1,16 @@
+-r requirements.txt
+xgboost
+lightgbm
+catboost
+shap
+torch>=2.0
+torchvision
+Pillow
+optuna
+imbalanced-learn
+umap-learn
+factor-analyzer
+semopy
+pyreadstat
+pyarrow
+xlrd
