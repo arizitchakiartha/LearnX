@@ -1,0 +1,25 @@
+{
+  "data_path": "data/raw/research_data.csv",
+  "target": "class_label",
+  "task": "classification",
+  "drop_columns": [
+    "outcome",
+    "group_id",
+    "date"
+  ],
+  "split": "group",
+  "group_column": "group_id",
+  "date_column": "date",
+  "test_size": 0.2,
+  "seed": 42,
+  "models": [
+    "logistic",
+    "random_forest",
+    "extra_trees",
+    "hist_gradient_boosting",
+    "svm",
+    "knn",
+    "mlp"
+  ],
+  "output_dir": "outputs/classification"
+}

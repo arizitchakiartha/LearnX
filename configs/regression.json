@@ -1,0 +1,25 @@
+{
+  "data_path": "data/raw/research_data.csv",
+  "target": "outcome",
+  "task": "regression",
+  "drop_columns": [
+    "class_label",
+    "group_id",
+    "date"
+  ],
+  "split": "time",
+  "group_column": "group_id",
+  "date_column": "date",
+  "test_size": 0.2,
+  "seed": 42,
+  "models": [
+    "linear",
+    "random_forest",
+    "extra_trees",
+    "hist_gradient_boosting",
+    "svm",
+    "knn",
+    "mlp"
+  ],
+  "output_dir": "outputs/regression"
+}
